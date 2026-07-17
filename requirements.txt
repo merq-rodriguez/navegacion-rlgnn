@@ -1,0 +1,13 @@
+# Dependencias para Streamlit Community Cloud (app.py).
+# Se fija torch en su rueda CPU para no descargar CUDA (pesado) y evitar fallos de build.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.12.0+cpu
+torch_geometric
+gymnasium
+networkx
+numpy
+pandas
+matplotlib
+scipy
+streamlit
+plotly
